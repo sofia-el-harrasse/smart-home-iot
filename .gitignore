@@ -1,0 +1,36 @@
+# ── Node-RED ──────────────────────────────────────────────────
+.node-red/
+node_modules/
+npm-debug.log
+*.log
+
+# ── Node-RED context storage (données persistantes locales) ───
+.node-red/context/
+flows_cred.json
+
+# ── Arduino / Wokwi build ───────────────────────────────────────
+.pio/
+build/
+*.bin
+*.elf
+*.hex
+.vscode/
+
+# ── Secrets — NE JAMAIS PUSHER ──────────────────────────────────
+settings.js
+*.env
+.env
+secrets.json
+credentials.json
+
+# ── Système ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+
+# ── Sorties temporaires ───────────────────────────────────────────
+*.tmp
+*.bak
+
+# ── Claude Code (config locale) ──
+.claude/

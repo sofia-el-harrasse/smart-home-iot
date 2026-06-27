@@ -1,0 +1,996 @@
+[
+    {
+        "id": "75c88f5194875a12",
+        "type": "tab",
+        "label": "Flux 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "btn_s_on",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_salon",
+        "order": 1,
+        "width": "3",
+        "height": "2",
+        "label": "⚡ Allumer",
+        "bgcolor": "#1a6b3c",
+        "payload": "1",
+        "payloadType": "str",
+        "topic": "home/relay1/cmd",
+        "x": 270,
+        "y": 780,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "btn_s_off",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_salon",
+        "order": 2,
+        "width": "3",
+        "height": "2",
+        "label": "🌙 Éteindre",
+        "bgcolor": "#6b1a1a",
+        "payload": "0",
+        "payloadType": "str",
+        "topic": "home/relay1/cmd",
+        "x": 270,
+        "y": 740,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "txt_salon",
+        "type": "ui_text",
+        "z": "75c88f5194875a12",
+        "group": "grp_salon",
+        "order": 3,
+        "width": "6",
+        "height": "1",
+        "name": "",
+        "label": "État",
+        "format": "{{msg.payload == '1' ? '✅ Allumée' : '⭕ Éteinte'}}",
+        "x": 190,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "btn_c_on",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_chambre",
+        "order": 1,
+        "width": "3",
+        "height": "2",
+        "label": "⚡ Allumer",
+        "bgcolor": "#1a6b3c",
+        "payload": "1",
+        "payloadType": "str",
+        "topic": "home/relay2/cmd",
+        "x": 270,
+        "y": 700,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "btn_c_off",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_chambre",
+        "order": 2,
+        "width": "3",
+        "height": "2",
+        "label": "🌙 Éteindre",
+        "bgcolor": "#6b1a1a",
+        "payload": "0",
+        "payloadType": "str",
+        "topic": "home/relay2/cmd",
+        "x": 270,
+        "y": 660,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "txt_chambre",
+        "type": "ui_text",
+        "z": "75c88f5194875a12",
+        "group": "grp_chambre",
+        "order": 3,
+        "width": "6",
+        "height": "1",
+        "name": "",
+        "label": "État",
+        "format": "{{msg.payload == '1' ? '✅ Allumée' : '⭕ Éteinte'}}",
+        "x": 190,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "btn_cu_on",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_cuisine",
+        "order": 1,
+        "width": "3",
+        "height": "2",
+        "label": "⚡ Allumer",
+        "bgcolor": "#1a6b3c",
+        "payload": "1",
+        "payloadType": "str",
+        "topic": "home/relay3/cmd",
+        "x": 270,
+        "y": 580,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "btn_cu_off",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_cuisine",
+        "order": 2,
+        "width": "3",
+        "height": "2",
+        "label": "🌙 Éteindre",
+        "bgcolor": "#6b1a1a",
+        "payload": "0",
+        "payloadType": "str",
+        "topic": "home/relay3/cmd",
+        "x": 270,
+        "y": 620,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "txt_cuisine",
+        "type": "ui_text",
+        "z": "75c88f5194875a12",
+        "group": "grp_cuisine",
+        "order": 3,
+        "width": "6",
+        "height": "1",
+        "name": "",
+        "label": "État",
+        "format": "{{msg.payload == '1' ? '✅ Allumée' : '⭕ Éteinte'}}",
+        "x": 230,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "btn_sdb_on",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_sdb",
+        "order": 1,
+        "width": "3",
+        "height": "2",
+        "label": "⚡ Allumer",
+        "bgcolor": "#1a6b3c",
+        "payload": "1",
+        "payloadType": "str",
+        "topic": "home/relay4/cmd",
+        "x": 270,
+        "y": 820,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "btn_sdb_off",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_sdb",
+        "order": 2,
+        "width": "3",
+        "height": "2",
+        "label": "🌙 Éteindre",
+        "bgcolor": "#6b1a1a",
+        "payload": "0",
+        "payloadType": "str",
+        "topic": "home/relay4/cmd",
+        "x": 270,
+        "y": 860,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "txt_sdb",
+        "type": "ui_text",
+        "z": "75c88f5194875a12",
+        "group": "grp_sdb",
+        "order": 3,
+        "width": "6",
+        "height": "1",
+        "name": "",
+        "label": "État",
+        "format": "{{msg.payload == '1' ? '✅ Allumée' : '⭕ Éteinte'}}",
+        "x": 190,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "mqttout",
+        "type": "mqtt out",
+        "z": "75c88f5194875a12",
+        "name": "→ ESP32",
+        "topic": "",
+        "retain": "false",
+        "broker": "broker1",
+        "x": 660,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "min1",
+        "type": "mqtt in",
+        "z": "75c88f5194875a12",
+        "name": "Relay1 State",
+        "topic": "home/relay1/state",
+        "broker": "broker1",
+        "inputs": 0,
+        "x": 130,
+        "y": 300,
+        "wires": [
+            [
+                "txt_salon",
+                "calcul_energie",
+                "timer1"
+            ]
+        ]
+    },
+    {
+        "id": "min2",
+        "type": "mqtt in",
+        "z": "75c88f5194875a12",
+        "name": "Relay2 State",
+        "topic": "home/relay2/state",
+        "broker": "broker1",
+        "inputs": 0,
+        "x": 130,
+        "y": 380,
+        "wires": [
+            [
+                "txt_chambre",
+                "calcul_energie",
+                "timer2"
+            ]
+        ]
+    },
+    {
+        "id": "min3",
+        "type": "mqtt in",
+        "z": "75c88f5194875a12",
+        "name": "Relay3 State",
+        "topic": "home/relay3/state",
+        "broker": "broker1",
+        "inputs": 0,
+        "x": 150,
+        "y": 180,
+        "wires": [
+            [
+                "txt_cuisine",
+                "calcul_energie",
+                "timer3"
+            ]
+        ]
+    },
+    {
+        "id": "min4",
+        "type": "mqtt in",
+        "z": "75c88f5194875a12",
+        "name": "Relay4 State",
+        "topic": "home/relay4/state",
+        "broker": "broker1",
+        "inputs": 0,
+        "x": 110,
+        "y": 460,
+        "wires": [
+            [
+                "txt_sdb",
+                "calcul_energie",
+                "timer4"
+            ]
+        ]
+    },
+    {
+        "id": "calcul_energie",
+        "type": "function",
+        "z": "75c88f5194875a12",
+        "name": "⚡ Calcul kWh",
+        "func": "var WATTS = {1:60, 2:40, 3:75, 4:25};\nvar PRIX_KWH = 1.18;\n\n// flow.get = PERSISTANT (survit au Deploy et redémarrage)\nvar states    = flow.get('states')    || {1:0,2:0,3:0,4:0};\nvar timers    = flow.get('timers')    || {1:0,2:0,3:0,4:0};\nvar kwh_total = flow.get('kwh_total') || 0;\n\nvar match = msg.topic.match(/home\\/relay(\\d+)\\/state/);\nif (!match) return null;\nvar n = parseInt(match[1]);\nvar newState = (msg.payload === '1' || msg.payload === 1) ? 1 : 0;\nvar now = Date.now();\n\n// Calculer kWh consommé avant de changer l'état\nif (states[n] === 1 && timers[n] > 0) {\n    var duree_h = (now - timers[n]) / 1000 / 3600;\n    kwh_total += (WATTS[n] / 1000) * duree_h;\n    flow.set('kwh_total', kwh_total);\n}\n\n// Mettre à jour état et timer\nstates[n] = newState;\ntimers[n] = (newState === 1) ? now : 0;\nflow.set('states', states);\nflow.set('timers', timers);\n\n// Puissance instantanée totale\nvar watts_now = 0;\nfor (var i = 1; i <= 4; i++) {\n    if (states[i] === 1) watts_now += WATTS[i];\n}\n\nvar cout = kwh_total * PRIX_KWH;\n\nreturn [\n    {payload: watts_now + ' W'},\n    {payload: kwh_total.toFixed(4) + ' kWh'},\n    {payload: cout.toFixed(4) + ' DH'}\n];",
+        "outputs": 3,
+        "x": 540,
+        "y": 200,
+        "wires": [
+            [
+                "txt_watts"
+            ],
+            [
+                "txt_kwh",
+                "gauge_kwh"
+            ],
+            [
+                "txt_cout"
+            ]
+        ]
+    },
+    {
+        "id": "txt_watts",
+        "type": "ui_text",
+        "z": "75c88f5194875a12",
+        "group": "grp_energie",
+        "order": 1,
+        "width": "4",
+        "height": "2",
+        "name": "",
+        "label": "🔌 Puissance actuelle",
+        "format": "<span style='font-size:2em;font-weight:bold;color:#f59e0b'>{{msg.payload}}</span>",
+        "x": 1180,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "txt_kwh",
+        "type": "ui_text",
+        "z": "75c88f5194875a12",
+        "group": "grp_kwh",
+        "order": 1,
+        "width": "4",
+        "height": "2",
+        "name": "",
+        "label": "📊 Total consommé",
+        "format": "<span style='font-size:2em;font-weight:bold;color:#3b82f6'>{{msg.payload}}</span>",
+        "x": 1680,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "gauge_kwh",
+        "type": "ui_gauge",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_kwh",
+        "order": 2,
+        "width": "4",
+        "height": "4",
+        "gtype": "gage",
+        "title": "kWh consommés",
+        "label": "kWh",
+        "format": "{{value}}",
+        "min": "0",
+        "max": "1",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3505"
+        ],
+        "x": 1670,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "txt_cout",
+        "type": "ui_text",
+        "z": "75c88f5194875a12",
+        "group": "grp_cout",
+        "order": 1,
+        "width": "4",
+        "height": "2",
+        "name": "",
+        "label": "💰 Coût estimé (1.18 DH/kWh)",
+        "format": "<span style='font-size:2em;font-weight:bold;color:#10b981'>{{msg.payload}}</span>",
+        "x": 1630,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "inject_tick",
+        "type": "inject",
+        "z": "75c88f5194875a12",
+        "name": "⏱ Tick toutes les 10s",
+        "repeat": "10",
+        "once": true,
+        "onceDelay": "1",
+        "payload": "",
+        "payloadType": "date",
+        "x": 960,
+        "y": 360,
+        "wires": [
+            [
+                "update_live"
+            ]
+        ]
+    },
+    {
+        "id": "update_live",
+        "type": "function",
+        "z": "75c88f5194875a12",
+        "name": "Mise à jour live kWh",
+        "func": "var WATTS = {1:60, 2:40, 3:75, 4:25};\nvar PRIX_KWH = 1.18;\n\nvar states    = flow.get('states')    || {1:0,2:0,3:0,4:0};\nvar timers    = flow.get('timers')    || {1:0,2:0,3:0,4:0};\nvar kwh_total = flow.get('kwh_total') || 0;\nvar now = Date.now();\n\n// Ajouter kWh en cours des relais encore allumés\nvar kwh_en_cours = 0;\nfor (var i = 1; i <= 4; i++) {\n    if (states[i] === 1 && timers[i] > 0) {\n        kwh_en_cours += (WATTS[i]/1000) * ((now - timers[i])/1000/3600);\n    }\n}\n\nvar kwh_affiche = kwh_total + kwh_en_cours;\nvar watts_now = 0;\nfor (var j = 1; j <= 4; j++) {\n    if (states[j] === 1) watts_now += WATTS[j];\n}\nvar cout = kwh_affiche * PRIX_KWH;\n\nreturn [\n    {payload: watts_now + ' W'},\n    {payload: kwh_affiche.toFixed(4) + ' kWh'},\n    {payload: cout.toFixed(4) + ' DH'}\n];",
+        "outputs": 3,
+        "x": 1240,
+        "y": 340,
+        "wires": [
+            [
+                "txt_watts"
+            ],
+            [
+                "txt_kwh",
+                "gauge_kwh"
+            ],
+            [
+                "txt_cout"
+            ]
+        ]
+    },
+    {
+        "id": "timer1",
+        "type": "function",
+        "z": "75c88f5194875a12",
+        "name": "⏱ Timer Salon",
+        "func": "var KEY = 'salon_on_time';\nvar SEUIL_MIN = 30;\nif (msg.payload === '1') {\n    if (!flow.get(KEY)) flow.set(KEY, Date.now());\n    var elapsed = (Date.now() - flow.get(KEY)) / 1000 / 60;\n    if (elapsed >= SEUIL_MIN) {\n        flow.set(KEY, null);\n        msg.topic   = '🚨 Alerte Home Automation - Salon';\n        msg.payload = 'Bonjour,\\n\\n'\n            + '⚠️ La lumière du SALON est allumée depuis '\n            + Math.floor(elapsed) + ' minutes.\\n\\n'\n            + '💡 Puissance : 60W\\n'\n            + '💰 Coût estimé : ' + ((60/1000)*(elapsed/60)*1.18).toFixed(4) + ' DH\\n\\n'\n            + 'Veuillez éteindre pour économiser l\\'énergie !\\n\\n'\n            + '---\\nHome Automation System\\nESP32 + MQTT + Node-RED';\n        return msg;\n    }\n} else {\n    flow.set(KEY, null);\n}\nreturn null;",
+        "outputs": 1,
+        "x": 560,
+        "y": 280,
+        "wires": [
+            [
+                "email_send"
+            ]
+        ]
+    },
+    {
+        "id": "timer2",
+        "type": "function",
+        "z": "75c88f5194875a12",
+        "name": "⏱ Timer Chambre",
+        "func": "var KEY = 'chambre_on_time';\nvar SEUIL_MIN = 30;\nif (msg.payload === '1') {\n    if (!flow.get(KEY)) flow.set(KEY, Date.now());\n    var elapsed = (Date.now() - flow.get(KEY)) / 1000 / 60;\n    if (elapsed >= SEUIL_MIN) {\n        flow.set(KEY, null);\n        msg.topic   = '🚨 Alerte Home Automation - Chambre';\n        msg.payload = 'Bonjour,\\n\\n'\n            + '⚠️ La lumière de la CHAMBRE est allumée depuis '\n            + Math.floor(elapsed) + ' minutes.\\n\\n'\n            + '🛏️ Puissance : 40W\\n'\n            + '💰 Coût estimé : ' + ((40/1000)*(elapsed/60)*1.18).toFixed(4) + ' DH\\n\\n'\n            + 'Veuillez éteindre pour économiser l\\'énergie !\\n\\n'\n            + '---\\nHome Automation System\\nESP32 + MQTT + Node-RED';\n        return msg;\n    }\n} else {\n    flow.set(KEY, null);\n}\nreturn null;",
+        "outputs": 1,
+        "x": 550,
+        "y": 380,
+        "wires": [
+            [
+                "email_send"
+            ]
+        ]
+    },
+    {
+        "id": "timer3",
+        "type": "function",
+        "z": "75c88f5194875a12",
+        "name": "⏱ Timer Cuisine",
+        "func": "var KEY = 'cuisine_on_time';\nvar SEUIL_MIN = 30;\nif (msg.payload === '1') {\n    if (!flow.get(KEY)) flow.set(KEY, Date.now());\n    var elapsed = (Date.now() - flow.get(KEY)) / 1000 / 60;\n    if (elapsed >= SEUIL_MIN) {\n        flow.set(KEY, null);\n        msg.topic   = '🚨 Alerte Home Automation - Cuisine';\n        msg.payload = 'Bonjour,\\n\\n'\n            + '⚠️ La lumière de la CUISINE est allumée depuis '\n            + Math.floor(elapsed) + ' minutes.\\n\\n'\n            + '🍳 Puissance : 75W\\n'\n            + '💰 Coût estimé : ' + ((75/1000)*(elapsed/60)*1.18).toFixed(4) + ' DH\\n\\n'\n            + 'Veuillez éteindre pour économiser l\\'énergie !\\n\\n'\n            + '---\\nHome Automation System\\nESP32 + MQTT + Node-RED';\n        return msg;\n    }\n} else {\n    flow.set(KEY, null);\n}\nreturn null;",
+        "outputs": 1,
+        "x": 600,
+        "y": 140,
+        "wires": [
+            [
+                "email_send"
+            ]
+        ]
+    },
+    {
+        "id": "timer4",
+        "type": "function",
+        "z": "75f5194875a12",
+        "name": "⏱ Timer Salle de bain",
+        "func": "var KEY = 'sdb_on_time';\nvar SEUIL_MIN = 30;\nif (msg.payload === '1') {\n    if (!flow.get(KEY)) flow.set(KEY, Date.now());\n    var elapsed = (Date.now() - flow.get(KEY)) / 1000 / 60;\n    if (elapsed >= SEUIL_MIN) {\n        flow.set(KEY, null);\n        msg.topic   = '🚨 Alerte Home Automation - Salle de bain';\n        msg.payload = 'Bonjour,\\n\\n'\n            + '⚠️ La lumière de la SALLE DE BAIN est allumée depuis '\n            + Math.floor(elapsed) + ' minutes.\\n\\n'\n            + '🚿 Puissance : 25W\\n'\n            + '💰 Coût estimé : ' + ((25/1000)*(elapsed/60)*1.18).toFixed(4) + ' DH\\n\\n'\n            + 'Veuillez éteindre pour économiser l\\'énergie !\\n\\n'\n            + '---\\nHome Automation System\\nESP32 + MQTT + Node-RED';\n        return msg;\n    }\n} else {\n    flow.set(KEY, null);\n}\nreturn null;",
+        "outputs": 1,
+        "x": 580,
+        "y": 460,
+        "wires": [
+            [
+                "email_send"
+            ]
+        ]
+    },
+    {
+        "id": "email_send",
+        "type": "e-mail",
+        "z": "75c88194875a12",
+        "server": "smtp.gmail.com",
+        "port": "465",
+        "authtype": "BASIC",
+        "saslformat": false,
+        "token": "oauth2Response.access_token",
+        "secure": true,
+        "tls": true,
+        "name": "",
+        "dname": "Envoyer Email Alerte",
+        "x": 940,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "55b901a4c0fbcf96",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "Reset kWh",
+        "group": "grp_kwh",
+        "order": 3,
+        "width": "4",
+        "height": "2",
+        "label": "🔄 Réinitialiser compteur",
+        "tooltip": "Remet à zéro le total kWh et le coût",
+        "color": "",
+        "bgcolor": "#dc2626",
+        "className": "",
+        "icon": "",
+        "payload": "reset",
+        "payloadType": "str",
+        "topic": "reset/kwh",
+        "topicType": "str",
+        "x": 810,
+        "y": 1120,
+        "wires": [
+            [
+                "64f430c7df41c0"
+            ]
+        ]
+    },
+    {
+        "id": "64f4305bc741c0",
+        "type": "function",
+        "z": "75c88f5194875a12",
+        "name": "🔄 Reset compteur",
+        "func": "// Remet a zero le total kWh et le cout\n// Les lampes encore allumees continuent a compter a partir de maintenant\nvar WATTS = {1:60, 2:40, 3:75, 4:25};\n\nvar states = flow.get('states') || {1:0,2:0,3:0,4:0};\nvar now = Date.now();\nvar newTimers = {1:0,2:0,3:0,4:0};\n\nfor (var i = 1; i <= 4; i++) {\n    if (states[i] === 1) newTimers[i] = now;\n}\n\nflow.set('kwh_total', 0);\nflow.set('timers', newTimers);\n\nvar watts_now = 0;\nfor (var j = 1; j <= 4; j++) {\n    if (states[j] === 1) watts_now += WATTS[j];\n}\n\nnode.warn('Compteur kWh reinitialise a 0');\n\nreturn [\n    {payload: watts_now + ' W'},\n    {payload: '0.0000 kWh'},\n    {payload: '0.0000 DH'}\n];",
+        "outputs": 3,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1050,
+        "y": 1120,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "38fd71c7a5d84c82",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_volet",
+        "order": 1,
+        "width": "3",
+        "height": "2",
+        "label": "⬆️ Monter",
+        "tooltip": "Ouvrir le volet a 100%",
+        "color": "",
+        "bgcolor": "#1a6b3c",
+        "className": "",
+        "icon": "",
+        "payload": "up",
+        "payloadType": "str",
+        "topic": "home/shutter/cmd",
+        "topicType": "str",
+        "x": 290,
+        "y": 1060,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "f50647e1cb8d3ae1",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_volet",
+        "order": 2,
+        "width": "3",
+        "height": "2",
+        "label": "⬇️ Descendre",
+        "tooltip": "Fermer le volet a 0%",
+        "color": "",
+        "bgcolor": "#6b1a1a",
+        "className": "",
+        "icon": "",
+        "payload": "down",
+        "payloadType": "str",
+        "topic": "home/shutter/cmd",
+        "topicType": "str",
+        "x": 300,
+        "y": 1120,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "5463a409139deceb",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_volet",
+        "order": 3,
+        "width": "6",
+        "height": "2",
+        "label": "⏹️ Arrêter",
+        "tooltip": "Stopper le volet a la position actuelle",
+        "color": "",
+        "bgcolor": "#f59e0b",
+        "className": "",
+        "icon": "",
+        "payload": "stop",
+        "payloadType": "str",
+        "topic": "home/shutter/cmd",
+        "topicType": "str",
+        "x": 310,
+        "y": 1160,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "3b6443f25b466f7a",
+        "type": "ui_slider",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "label": "🎚️ Position manuelle (%)",
+        "tooltip": "",
+        "group": "grp_volet",
+        "order": 4,
+        "width": "6",
+        "height": "1",
+        "passthru": false,
+        "outs": "end",
+        "topic": "home/shutter/cmd",
+        "topicType": "str",
+        "min": 0,
+        "max": "100",
+        "step": 5,
+        "className": "",
+        "x": 230,
+        "y": 1480,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d53ab8a846bd8453",
+        "type": "mqtt in",
+        "z": "75c88f5194875a12",
+        "name": "Shutter Position",
+        "topic": "home/shutter/position",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "broker1",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 230,
+        "y": 1540,
+        "wires": [
+            [
+                "42423774f093ca02",
+                "271e9f0e7078d196"
+            ]
+        ]
+    },
+    {
+        "id": "42423774f093ca02",
+        "type": "ui_text",
+        "z": "75c88f5194875a12",
+        "group": "grp_volet",
+        "order": 5,
+        "width": "6",
+        "height": "1",
+        "name": "",
+        "label": "📍 Position actuelle",
+        "format": "<span style='font-size:1.5em;font-weight:bold;color:#3b82f6'>{{msg.payload}} %</span>",
+        "layout": "row-spread",
+        "className": "",
+        "x": 500,
+        "y": 1500,
+        "wires": []
+    },
+    {
+        "id": "271e9f0e7078d196",
+        "type": "ui_gauge",
+        "z": "75c88f5194875a12",
+        "name": "",
+        "group": "grp_volet",
+        "order": 6,
+        "width": "6",
+        "height": "4",
+        "gtype": "gage",
+        "title": "🪟 Position du volet",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#c23838",
+            "#e6e600",
+            "#00b500"
+        ],
+        "seg1": "33",
+        "seg2": "66",
+        "diff": false,
+        "className": "",
+        "x": 530,
+        "y": 1580,
+        "wires": []
+    },
+    {
+        "id": "inject_open_morning",
+        "type": "inject",
+        "z": "75c88f5194875a12",
+        "name": "⏰ 7h00 - Ouvrir volet",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "00 07 * * *",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "home/shutter/cmd",
+        "payload": "up",
+        "payloadType": "str",
+        "x": 290,
+        "y": 900,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "inject_close_evening",
+        "type": "inject",
+        "z": "75c88f5194875a12",
+        "name": "🌙 20h00 - Fermer volet",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "00 20 * * *",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "home/shutter/cmd",
+        "payload": "down",
+        "payloadType": "str",
+        "x": 290,
+        "y": 940,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "btn_test_schedule",
+        "type": "ui_button",
+        "z": "75c88f5194875a12",
+        "name": "Test planning",
+        "group": "grp_volet",
+        "order": 7,
+        "width": "6",
+        "height": "1",
+        "passthru": false,
+        "label": "⏰ Tester planning maintenant (ouvrir)",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#9333ea",
+        "className": "",
+        "icon": "",
+        "payload": "up",
+        "payloadType": "str",
+        "topic": "home/shutter/cmd",
+        "topicType": "str",
+        "x": 310,
+        "y": 980,
+        "wires": [
+            [
+                "mqttout"
+            ]
+        ]
+    },
+    {
+        "id": "min_pir_salon",
+        "type": "mqtt in",
+        "z": "75c88f5194875a12",
+        "name": "PIR Salon",
+        "topic": "home/pir/salon",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "broker1",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 980,
+        "y": 960,
+        "wires": [
+            [
+                "txt_pir_salon"
+            ]
+        ]
+    },
+    {
+        "id": "txt_pir_salon",
+        "type": "ui_text",
+        "z": "75c88f5194875a12",
+        "group": "grp_salon",
+        "order": 4,
+        "width": "6",
+        "height": "1",
+        "name": "",
+        "label": "🚶 Mouvement salon",
+        "format": "{{msg.payload == '1' ? '🟢 Presence detectee' : '⚪ Aucun mouvement'}}",
+        "layout": "row-spread",
+        "className": "",
+        "x": 1180,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "grp_salon",
+        "type": "ui_group",
+        "name": "💡 Salon",
+        "tab": "tab1",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "grp_chambre",
+        "type": "ui_group",
+        "name": "🛏️ Chambre",
+        "tab": "tab1",
+        "order": 2,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "grp_cuisine",
+        "type": "ui_group",
+        "name": "🍳 Cuisine",
+        "tab": "tab1",
+        "order": 3,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "grp_sdb",
+        "type": "ui_group",
+        "name": "🚿 Salle de bain",
+        "tab": "tab1",
+        "order": 4,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "broker1",
+        "type": "mqtt-broker",
+        "name": "HiveMQ",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "NodeRED_CLEAN_001",
+        "usetls": false,
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "grp_energie",
+        "type": "ui_group",
+        "name": "⚡ Consommation en temps réel",
+        "tab": "tab2",
+        "order": 1,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grp_kwh",
+        "type": "ui_group",
+        "name": "📊 Compteur kWh",
+        "tab": "tab2",
+        "order": 2,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grp_cout",
+        "type": "ui_group",
+        "name": "💰 Coût estimé",
+        "tab": "tab2",
+        "order": 3,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "grp_volet",
+        "type": "ui_group",
+        "name": "🪟 Contrôle du volet",
+        "tab": "tab_volet",
+        "order": 1,
+        "disp": true,
+        "width": "12"
+    },
+    {
+        "id": "tab1",
+        "type": "ui_tab",
+        "name": "Smart Home",
+        "icon": "home",
+        "order": 1
+    },
+    {
+        "id": "tab2",
+        "type": "ui_tab",
+        "name": "⚡ Énergie",
+        "icon": "flash_on",
+        "order": 2
+    },
+    {
+        "id": "tab_volet",
+        "type": "ui_tab",
+        "name": "🪟 Volet",
+        "icon": "roller_shades",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "2ac5801f17b12c58",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-email": "5.2.3"
+        }
+    }
+]
